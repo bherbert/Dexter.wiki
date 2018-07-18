@@ -1,6 +1,6 @@
 # Writing the Robot
 
-In DDE, robot.js, the [Dexter.write_to_robot](https://github.com/cfry/dde/search?utf8=%E2%9C%93&q=Dexter.write_to_robot+filename%3Arobot.js&type=) function, writes file data to the Dexter filesystem via the capital 'W' [oplet](Command-oplet-instruction). For details, see [code](https://github.com/cfry/dde/blob/99e37f9f466b3c374953581aefde0e27e1582fcd/robot.js#L1585)
+In DDE, robot.js, the [Dexter.write_to_robot](https://github.com/cfry/dde/search?utf8=%E2%9C%93&q=Dexter.write_to_robot+filename%3Arobot.js&type=) function, writes file data to the Dexter filesystem via the capital 'W' [oplet](Command-oplet-instruction). For details, see [code](https://github.com/cfry/dde/blob/99e37f9f466b3c374953581aefde0e27e1582fcd/robot.js#L1585).
 
 ## Sub-Commands
 
