@@ -176,8 +176,8 @@ Now you can make a file with some Javascript in it that makes a websocket connec
 ```javascript
 <html>
 <body> 
-	Hi James
-	<div id="stat">hello</div>
+  Hi James
+  <div id="stat">hello</div>
 <script type="text/javascript">
 
    var count = 0 let port = 3000 let ip_address = self.location.hostname //"192.168.0.137"
