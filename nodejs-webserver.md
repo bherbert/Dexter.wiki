@@ -176,6 +176,86 @@ and then go to http://_dexers-ip-address_/index.html you should see "HELLO WORLD
 
 Now you can make a file with some Javascript in it that makes a websocket connection to the Node.JS server on port 3000, which will then make a _raw_ socket connection to Dexter on port 50000, and pass on your request, and log the result. Like this:
 
+````
+<html>
+<body> 
+	Hi James
+	<div id="stat">hello</div>
+<script type="text/javascript">
+	var count = 0
+	let port = 3000
+	let ip_address = self.location.hostname //"192.168.0.137"
+	//may not be an ip address... 
+	let interval = 1000 //how often to update status
+	let ws = new WebSocket('ws://'+ip_address+":"+port)
+	ws.binaryType = "arraybuffer" //avoids the blob
+	ws.onopen =  function(){
+		self.status="open"
+		getDexterStatus()
+		}
+	ws.onerror = function(error) {
+		self.status="error"+error
+		}
+	ws.onmessage = function(msg) {
+		data = new Int32Array(msg.data)
+		if ('g'.charCodeAt(0) == data[4]) {//status
+			displayStatus(msg.ip_address,data)
+//1,0,1531787828,349602,103,0,0,0,0,0,0,0,0,0,3703,2967,0,0,0,2147483647,0,0,0,0,293,56,0,0,0,2147483647,0,0,0,0,809,3063,0,0,0,2147483647,0,0,0,0,1682,3675,0,0,0,2147483647,0,0,0,0,1990,218,0,0,0,2147483647
+			}
+		//document.write("message:"+data.length+"  "+data)
+		//ws.close()
+		}
+
+	function getDexterStatus(){
+		ws.send("1 "+(count++)+" 1 undefined g")
+		setTimeout(function(){getDexterStatus()},interval)
+		}
+	function displayStatus(ip,data){
+		var stat=document.getElementById('stat')
+		stat.innerHTML=ip_address+" Job: "+data[0]+" No: "+data[1]+" Op: "+String.fromCharCode(data[4])
+		//+data.toString()
+		data = data.slice(10,60)
+//https://github.com/cfry/dde/blob/99e37f9f466b3c374953581aefde0e27e1582fcd/robot.js#L2247
+//https://github.com/cfry/dde/blob/master/robot.js#L1907
+		let label = new Array("ANGLE","DELTA","PID_DELTA","FORCE_CALC_ANGLE","A2D_SIN","A2D_COS","PLAYBACK","SENT","SLOPE","MEASURED_ANGLE")
+		let tdstyle="border:1px solid black; "
+		var num=0
+        tbl  = document.createElement('table');
+	    tbl.style = 'font-family: Arial, Helvetica, sans-serif; border-collapse: collapse; border: 1px solid black; width:100px;';
+	    var tr = tbl.insertRow(); //top header
+        var td = tr.insertCell();
+        td.appendChild(document.createTextNode('Cell'));
+        td.style = tdstyle+" background-color:#808080; color:#ffffff;";
+        td.innerText=" "
+        for(var j = 1; j < 6; j++){ //top labels
+            var td = tr.insertCell();
+            td.appendChild(document.createTextNode('Cell'));
+            td.style = tdstyle+" background-color:#808080; color:#ffffff;";
+            td.innerText="Joint:"+j
+        	}
+	    for(var i = 0; i < 10; i++){
+	        var tr = tbl.insertRow(); //data lines
+            var td = tr.insertCell(); //left header label
+            td.appendChild(document.createTextNode('Cell'));
+            td.style = tdstyle+" text-align: right; background-color:#808080; color:#ffffff;";
+            td.innerText=label[i]
+	        for(var j = 0; j < 5; j++){
+                var td = tr.insertCell();
+                td.appendChild(document.createTextNode('Cell'));
+                td.style = tdstyle;
+                num=data[j*10+i]
+                if (9==i && 2147483647==num) num="UNKNOWN"
+                td.innerText=num
+		        }
+		    }
+		stat.appendChild(tbl)
+
+		}
+</script>
+</body>
+</html>
+````
+
 ```JAVASCRIPT
 <html>
 <body> 
