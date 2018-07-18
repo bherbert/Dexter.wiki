@@ -23,7 +23,7 @@ https://www.liquidweb.com/kb/how-to-install-node-js-via-nvm-node-version-manager
 The Node.js installation process uses NVM (Node Version Manager), and the procedure for installing that is described [here](
 https://www.liquidweb.com/kb/how-to-install-nvm-node-version-manager-for-node-js-on-ubuntu-12-04-lts/).
 
-### Additonal Dependencies
+### Additional Dependencies
 
 Everything is up to date, so you can start at:
 
