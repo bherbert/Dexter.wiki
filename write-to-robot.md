@@ -1,6 +1,6 @@
 # Writing the Robot
 
-In DDE, robot.js, the [`Dexter.write_to_robot`](https://github.com/cfry/dde/search?utf8=%E2%9C%93&q=Dexter.write_to_robot+filename%3Arobot.js&type=) function, writes file data to the Dexter filesystem via the capital 'W' [oplet](Command-oplet-instruction.md). For details, see [code](https://github.com/cfry/dde/blob/master/robot.js#L1479).
+In DDE, robot.js, the [`Dexter.write_to_robot`](https://github.com/cfry/dde/search?utf8=%E2%9C%93&q=Dexter.write_to_robot+filename%3Arobot.js&type=) function, writes file data to the Dexter filesystem via the capital 'W' [oplet](Command-oplet-instruction). For details, see [code](https://github.com/cfry/dde/blob/master/robot.js#L1479).
 
 ## Sub-Commands
 
@@ -11,7 +11,7 @@ Subcommands:
 * m: Middle file data. <BR>`make_ins("W", "m", max_content_chars, a_string.substring(next_start_index, next_start_index + max_content_chars))`
 * e: End File data. <BR>`make_ins("W", "e", chars_left, a_string.substring(next_start_index, a_string.length))`
 
-In the original version, there is no function in the DexRun.c [Firmware](Firmware.md) to process these commands on the Dexter side. That function has been added in this [commit](https://github.com/HaddingtonDynamics/Dexter/commit/19d08c26abacf4c81fc2c5427b03adc24d37b51b).
+In the original version, there is no function in the DexRun.c [Firmware](Firmware) to process these commands on the Dexter side. That function has been added in this [commit](https://github.com/HaddingtonDynamics/Dexter/commit/19d08c26abacf4c81fc2c5427b03adc24d37b51b).
 
 ## Binary Transfers
 

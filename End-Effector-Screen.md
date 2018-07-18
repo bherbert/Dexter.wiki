@@ -1,6 +1,6 @@
 # End Effector Screen 
 
-The new [Tool Interface Standard](End-Effectors.md) includes a [Tinyscreen+](https://tinycircuits.com/collections/processors/products/tinyscreenplus) ARM-based Arduino-compatible processor with a small OLED screen, 4 buttons, and lots of IO. 
+The new [Tool Interface Standard](End-Effectors) includes a [Tinyscreen+](https://tinycircuits.com/collections/processors/products/tinyscreenplus) ARM-based Arduino-compatible processor with a small OLED screen, 4 buttons, and lots of IO. 
 
 _Note: This is NOT the Tinyscreen. The + sign makes a huge difference._
 

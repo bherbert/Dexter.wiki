@@ -1,10 +1,10 @@
 # Dexter Status Data
 
-The status of the Dexter robot arm is returned to [DDE](DDE.md) by the [Firmware](Firmware.md) after every command. 
+The status of the Dexter robot arm is returned to [DDE](DDE) by the [Firmware](Firmware) after every command. 
 
 All the `_DELTA` and `_AT` values are scaled by the calibration values in the AxisCal.txt file. 
 
-[DDE](DDE.md) calculates additional status data and adds it to the [status array](https://github.com/cfry/dde/blob/e53ec91c4c6e0d3755a4e370af5d62ac8dc84e22/doc/ref_man.html#L2730) available to jobs. This includes slope values for each joint.
+[DDE](DDE) calculates additional status data and adds it to the [status array](https://github.com/cfry/dde/blob/e53ec91c4c6e0d3755a4e370af5d62ac8dc84e22/doc/ref_man.html#L2730) available to jobs. This includes slope values for each joint.
 
 The actually returned data includes:
 

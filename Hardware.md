@@ -9,10 +9,10 @@ Dexter hardware includes:
 * Harmonic or Wave drives
 * Steel shafts and bearings
 * Carbon fiber strakes and tubes
-* [Motor driver / interface PCB](Motor-Control-PCB.md)
+* [Motor driver / interface PCB](Motor-Control-PCB)
 * Xilinx based MicroZed processor board [Schematic Rev F](http://microzed.org/sites/default/files/documentations/MicroZed_Rev_F_Schematic_141212.pdf)
-* [Micro SD card](SD-Card-Image.md)
+* [Micro SD card](SD-Card-Image)
 * Wiring harness
-* [End effector tool interface](End-Effectors.md)
+* [End effector tool interface](End-Effectors)
 
-Many different end effectors will be developed for Dexter, and they will be documented in the [End effector list](End-Effectors.md).
+Many different end effectors will be developed for Dexter, and they will be documented in the [End effector list](End-Effectors).

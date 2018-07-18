@@ -1,6 +1,6 @@
 # SD Card Image
 
-All of Dexter's [firmware](Firmware.md), it's [gateware](Gateware.md), as well as the Ubuntu OS and configuration files, are stored on the Micro SD card inserted into the MicroZed board. Although all the files on that card can be edited once Dexter is running, installing a new image is a quick way to make sure everything is setup correctly. A fresh image install is required when building a new Dexter.
+All of Dexter's [firmware](Firmware), it's [gateware](Gateware), as well as the Ubuntu OS and configuration files, are stored on the Micro SD card inserted into the MicroZed board. Although all the files on that card can be edited once Dexter is running, installing a new image is a quick way to make sure everything is setup correctly. A fresh image install is required when building a new Dexter.
 
 ## Writing a new SD Card Image
 

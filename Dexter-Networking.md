@@ -18,7 +18,7 @@ In the future Dexter will use DHCP, so it's IP address will be whatever is assig
 	- you can also download and install
 [Advanced IP Scanner](http://www.advanced-ip-scanner.com).
 
-Once you are connected, you can shell into Dexter to update the [firmware](Firmware.md), or do development in the onboard Linux OS, or just connect via [DDE](DDE.md) to develop and run jobs. 
+Once you are connected, you can shell into Dexter to update the [firmware](Firmware), or do development in the onboard Linux OS, or just connect via [DDE](DDE) to develop and run jobs. 
 
 You generally should NOT need to actually give Dexter access to the internet, but if you need that for some reason, you will need that CAT5 cable to run between Dexter and your Router. After a restart, Dexter should automatically connect and have internet access. You can test that with `ping www.google.com` (press Ctrl+C to stop). If it works, great! If not, here are some common errors and how to resolve them.
 

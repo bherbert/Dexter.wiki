@@ -9,9 +9,9 @@ It's an ideal way to develop a web server that runs on Dexter, serves a web page
 
 ## Installing Node.js on Dexter
 
-Because we need to download files, your Dexter must be connected to your router and the internet. Check [Dexter Networking](Dexter-Networking.md) for more information.
+Because we need to download files, your Dexter must be connected to your router and the internet. Check [Dexter Networking](Dexter-Networking) for more information.
 
-[SSH into Dexter](SSH-into-Dexter.md).
+[SSH into Dexter](SSH-into-Dexter).
 
 To ensure you have enough space check that `df -h ` shows more than 4.0G available.
 
@@ -56,7 +56,7 @@ Notes:
 
 ## A Node.js Web / socket server.
 
-To setup a simple web server / socket interface to the Dexter [Firmware](Firmware.md), first create a sub-folder under the share:
+To setup a simple web server / socket interface to the Dexter [Firmware](Firmware), first create a sub-folder under the share:
 
 `mkdir /srv/samba/share/www`
 
@@ -262,4 +262,4 @@ The raw data returned would be something like:
 `1,0,1531789558,73782,103,0,0,0,0,0,0,0,0,0,3757,3003,0,0,0,2147483647,0,0,0,0,286,56,0,0,0,2147483647,0,0,0,0,786,3015,0,0,0,2147483647,0,0,0,0,1688,3687,0,0,0,2147483647,0,0,0,0,2004,216,0,0,0,2147483647
 `
 
-You can see the returned little endian integer values (4 bytes each) which are 1, 1, then the two times, and the 103 (67 hex) is the 'g'. The rest of the data includes all the [status values](status-data). See [Dexter - DDE communications](DexRun-DDE-communications.md) for more on how to talk to Dexter via the socket interface.
+You can see the returned little endian integer values (4 bytes each) which are 1, 1, then the two times, and the 103 (67 hex) is the 'g'. The rest of the data includes all the [status values](status-data). See [Dexter - DDE communications](DexRun-DDE-communications) for more on how to talk to Dexter via the socket interface.
