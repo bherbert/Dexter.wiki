@@ -7,7 +7,8 @@ A few things noted that probably need some more words:
   * see [Firmware-Updating](Firmware-Updating)
   * see [nodejs-webserver](nodejs-webserver)
 * [Firmware](Firmware)
-  * Strange path -- in [Updating Firmware](Firmware-Updating) there's the path `/usr/src/xillinux/xillybus-lite/demo` used in the Makefile reference.  #FixThis?  NOTE: The instructions laid out in that firmware build workflow are very confusing with many out-of-context references. I don't think there's any way someone could actually build it from those instructions.
+  * Strange path -- in [Updating Firmware](Firmware-Updating) there's the path `/usr/src/xillinux/xillybus-lite/demo` used in the Makefile reference.  #FixThis?  
+  * NOTE: The instructions laid out in that firmware build workflow are very confusing with many out-of-context references. I don't think there's any way someone could actually build it from those instructions.
 * [NodeJS Server](nodejs-webserver)
   * The reason for the node.js page? -- Write a paragraph outlining *why* someone would want to control Dexter via that script?  There's already the DDE (which presumably does *everything*), so what's the use case here?
 * [DDE](DDE) 
