@@ -67,7 +67,7 @@ Change "uiotest" to "DexRun". It should look like this:
 
 ```c
 #!/bin/sh
-ech0 "changing directory"
+echo "changing directory"
 cd /usr/src/xillinux/xillybus-lite/demo
 cp -f /srv/samba/share/DexRun.c .
 make
