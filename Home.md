@@ -1,1 +1,6 @@
-Welcome to the Dexter wiki! - 2018-07-18 
+Dexter has the following main components:
+
+* [DDE](DDE.md) - the Dexter Development Environment.
+* [Firmware](Firmware.md) installed on Dexter's microcontroller board
+* [Gateware](Gateware.md) code loaded into FPGAs that control the hardware
+* [Hardware](Hardware.md)
