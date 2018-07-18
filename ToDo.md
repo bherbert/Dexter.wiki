@@ -15,3 +15,4 @@ A few things noted that probably need some more words:
   * "_Note that all of this is documented in the DDE help system_"
   * Link up those references
   * BUG: the iframe holding the DDE Help System (on [this page](http://hdrobotic.com/software/)) doesn't scroll, so the help there isn't very useful.
+    * Note: adding a `overflow:visible;` style to the iframe fixes it in Chrome but not in Safari. `scrolling="true"` was deprecated in HTML5 so it needs to be done in CSS.
