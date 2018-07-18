@@ -6,6 +6,7 @@ A few things noted that probably need some more words:
 * The reason for the node.js page? -- Write a paragraph outlining *why* someone would want to control Dexter via that script?  There's already the DDE (which presumably does *everything*), so what's the use case here?
 * Use Case: DDE Help System is readily accessible
 
-```As a Dexter-curious new person,
+```
+As a Dexter-curious new person,
   I want the ability to review the DDE Help System without needing clone a repo and figure out where it is
 ```
