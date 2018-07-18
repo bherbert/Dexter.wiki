@@ -17,41 +17,41 @@ In the original version, there is no function in the DexRun.c [Firmware](Firmwar
 
 Because certain characters need to be escaped, the DDE code must be changed. The following, when placed in dde_init.js in the dde_apps document folder, will allow binary transfers to Dexter's file system (given good connectivity). There are concerns about packet order, but so far it seems to work reliably.
 
-```c
-Dexter.socket_encode = function(c) {
+```javascript
+
+Dexter.socket_encode = function (c) {
     let hexchars = "0123456789ABCDEF"
     let high_nibble = (c / 16) & 0x0F
     let low_nibble = c & 0x0F
     return "%" + hexchars[high_nibble] + hexchars[low_nibble]
 }
 
-Dexter.write_to_robot = function(a_string="", file_name=null){
+Dexter.write_to_robot = function (a_string = "", file_name = null) {
     let max_content_chars = 64 //244 //252 //ie 256 - 4 for (instruction_id, oplet, suboplet, length
     let i = 0
     let code = 0
     let payload = ""
     let instrs = []
     debugger
-    if (file_name){
+    if (file_name) {
         instrs.push(make_ins("W", "f", 0, file_name))
-    	}
-	while (i < a_string.length) {
-    	code = a_string[i].charCodeAt(0) //numerical ASCII value of current character. 
+    }
+    while (i < a_string.length) {
+        code = a_string[i].charCodeAt(0) //numerical ASCII value of current character.
         if ((0x00 == code || 0x3B == code || 0x25 == code)) {
-	        payload += Dexter.socket_encode(code)
-            }
-        else {
-        	payload += a_string[i]
-            }
+            payload += Dexter.socket_encode(code)
+        } else {
+            payload += a_string[i]
+        }
         if (payload.length >= max_content_chars) {
-	        instrs.push(make_ins("W", "m", payload.length, payload))
+            instrs.push(make_ins("W", "m", payload.length, payload))
             payload = ""
-            }
+        }
         i++
-    	}
+    }
     instrs.push(make_ins("W", "e", payload.length, payload)) //close the file
     return instrs
-	}
+}
 ```
 
 ## Future Changes
