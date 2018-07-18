@@ -34,7 +34,7 @@ You generally should NOT need to actually give Dexter access to the internet, bu
 
 - *"Unknown host"* - The DNS system could not resolve the name to an IP address. 
 
-	Try `ping 8.8.8.8` instead. If you CAN ping 8.8.8.8 but still have no DNS (e.g. ping www.google.com) fails, then try adding 
+	Try `ping 8.8.8.8` instead. If you CAN ping 8.8.8.8 but still have no DNS (e.g. `ping www.google.com`) fails, then try adding 
 `nameserver 8.8.8.8`
 to a file called  /etc/resolvconf/resolv.conf.d/base
 E.g.
