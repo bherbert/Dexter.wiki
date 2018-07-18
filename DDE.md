@@ -1,13 +1,13 @@
 # Dexter Development Environment (DDE)
 
-[Dexter Development Environment](https://github.com/HaddingtonDynamics/Dexter/blob/master/DDE/README)
+[Dexter Development Environment](https://github.com/HaddingtonDynamics/Dexter/blob/master/DDE/README.md)
 
 DDE allows users to develop and run software on multiple platforms to control the Dexter 5-axis robot arm. 
 It is fundamentally a JavaScript development environment with lots of extensions. See [DexRun-DDE-communications](DexRun-DDE-communications) for more detail about the communications between DDE and Dexter.
 
 ## Programming notes:
 
-**Debugging:** _Note that all of this is documented in the DDE help system_
+**Debugging:** _Note that all of this is documented in the [DDE help system](DDE-help-system)_.
 
 - `out` - This function can be wrapped around _anything_ to dump a copy of the result to the output panel when it is evaluated, _without_ any change in program behavior. It returns whatever it prints, so there is no side effect to it being included. E.g. 
 
