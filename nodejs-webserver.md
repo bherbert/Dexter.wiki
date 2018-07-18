@@ -18,7 +18,7 @@ To ensure you have enough space check that `df -h ` shows more than 4.0G availab
 ### Base Dependencies
 
 To install Node.js, you can use the method outlined [here](
-https://www.liquidweb.com/kb/how-to-install-node-js-via-nvm-node-version-manager-on-ubuntu-12-04-lts/)
+https://www.liquidweb.com/kb/how-to-install-node-js-via-nvm-node-version-manager-on-ubuntu-12-04-lts/).
 
 The Node.js installation process uses NVM (Node Version Manager), and the procedure for installing that is described [here](
 https://www.liquidweb.com/kb/how-to-install-nvm-node-version-manager-for-node-js-on-ubuntu-12-04-lts/).
