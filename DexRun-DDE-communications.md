@@ -10,11 +10,11 @@ Fields are separated by a space (but could be comma) and the request is terminat
 
 ### Header
 
-- ​***job_id***: Mapped to an actual job object. There can be many jobs and this number indexes the job the data came from.
-- ***instruction id***: Index of the instruction in the jobs do_list array. e.g. In a Job with 4 instructions, the id will be 4 for the last instruction. 
-- ***start***: Time (in milliseconds since Jan 1, 1970) when the instruction was started.
-- ***end***: Time the instruction ended. Since the instruction hasn't ended, its end time is "undefined."
-- [***instruction***](Command-oplet-instruction.md): The command / oplet / instruction to be executed.
+- ​_job_id_: Mapped to an actual job object. There can be many jobs and this number indexes the job the data came from.
+- _instruction_id_: Index of the instruction in the jobs do_list array. e.g. In a Job with 4 instructions, the id will be 4 for the last instruction. 
+- _start_: Time (in milliseconds since Jan 1, 1970) when the instruction was started.
+- _end_: Time the instruction ended. Since the instruction hasn't ended, its end time is "undefined."
+- [_instruction_](Command-oplet-instruction): The command / oplet / instruction to be executed.
 
 For example, the following command will return a status update:
 
