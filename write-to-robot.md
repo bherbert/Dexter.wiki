@@ -19,7 +19,7 @@ Because certain characters need to be escaped, the DDE code must be changed. The
 
 ```c
 Dexter.socket_encode = function(c) {
-	let hexchars = "0123456789ABCDEF"
+    let hexchars = "0123456789ABCDEF"
     let high_nibble = (c / 16) & 0x0F
     let low_nibble = c & 0x0F
     return "%" + hexchars[high_nibble] + hexchars[low_nibble]
