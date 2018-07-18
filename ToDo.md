@@ -8,5 +8,6 @@ A few things noted that probably need some more words:
 
 ```
 As a Dexter-curious new person,
-  I want the ability to review the DDE Help System without needing clone a repo and figure out where it is
+  I want the ability to review the DDE Help System 
+  without needing clone a repo and figure out where it is.
 ```
