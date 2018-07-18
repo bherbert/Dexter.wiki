@@ -1,4 +1,4 @@
-# Dexter Gateway
+# Dexter Gateware
 
 See [Dexter Gateware](https://github.com/HaddingtonDynamics/Dexter/tree/master/Gateware)
 
@@ -6,4 +6,4 @@ See [Dexter Gateware](https://github.com/HaddingtonDynamics/Dexter/tree/master/G
 
 Dexter's gateware configures the [Xilinx Inc. XC7Z010-1CLG400C FPGA](http://www.xilinx.com/support/documentation/data_sheets/ds190-Zynq-7000-Overview.pdf) from the image on the [Micro SD card](SD-Card-Image.md) on the [MicroZed](http://zedboard.org/product/microzed) board. 
 
-The DexRun.c [firmware](Firmware.md) communicates with the gateware by setting and reading memory mapped registers. 
+The DexRun.c [firmware](Firmware) communicates with the gateware by setting and reading memory mapped registers. 
